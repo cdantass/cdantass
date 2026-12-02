@@ -34,12 +34,12 @@ Sou Cauã, Software Engineer com foco em Back-end Java, Spring Boot, IA Generati
 <p align="center">
   <img
     alt="Estatísticas do GitHub"
-    height="190"
+    height="150"
     src="https://github-readme-stats.vercel.app/api?username=cdantass&show_icons=true&theme=tokyonight&locale=pt-br&cache_seconds=21600"
   />
   <img
     alt="Tecnologias mais utilizadas"
-    height="190"
+    height="150"
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=cdantass&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9&cache_seconds=21600"
   />
 </p>
