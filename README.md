@@ -52,13 +52,3 @@ Sou Cauã, Software Engineer com foco em Back-end Java, Spring Boot, AWS e Intel
    src="https://github-readme-streak-stats.herokuapp.com/?user=cdantass&theme=tokyonight&hide_border=true"
  />
 </p>
-
----
-
-## 🏆 Conquistas
-
-<p align="center">
- <img
-   src="https://github-profile-trophy.vercel.app/?username=cdantass&theme=tokyonight&no-frame=true&no-bg=true&margin-w=15"
- />
-</p>
