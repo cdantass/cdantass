@@ -5,7 +5,7 @@
  <a href="./README-EN.md">🇺🇸 English</a>
 </p>
 
-**Software Engineer | Java • Golang • AWS • IA Generativa**
+**Software Engineer | Java • Python • AWS • IA Generativa**
 
 Sou Cauã, Software Engineer com foco em Java, Spring Boot, AWS e Inteligência Artificial Generativa. Desenvolvo APIs, microsserviços, aplicações corporativas e soluções baseadas em LLMs, arquiteturas RAG e automação inteligente. Tenho experiência na construção de sistemas escaláveis, integração entre serviços, computação em nuvem e pipelines de CI/CD, utilizando boas práticas de engenharia de software para transformar desafios de negócio em soluções robustas e eficientes.
 
