@@ -1,43 +1,26 @@
-# 👨🏻‍💻 Cauã Dantas
+# Cauã Dantas
 
 <p align="center">
- <a href="./README.md">🇧🇷 Português</a> •
- <a href="./README-EN.md">🇺🇸 English</a>
+  <a href="./README.md">🇧🇷 Português</a> • <a href="./README-EN.md">🇺🇸 English</a>
 </p>
 
-**Software Engineer | Java • Python • AWS • Generative AI**
+**Back-end Developer | Java • Spring Boot • Python • Generative AI**
 
-I'm Cauã, a Software Engineer focused on Java Back-end development, Spring Boot, AWS, and Generative AI. I build APIs, microservices, enterprise applications, and intelligent solutions powered by LLMs, RAG architectures, and AI-driven automation. I have experience designing scalable systems, integrating distributed services, working with cloud technologies, and implementing CI/CD pipelines, always applying software engineering best practices to deliver robust and efficient business solutions.
+I build APIs and applications with Java, Spring Boot and Python, and solutions using LLMs and RAG. Student at Universidade Tiradentes (graduating in 2027), based in Aracaju, Brazil.
 
----
+## Featured projects
 
-## 🤖 Languages & Technologies
+| Project | What it does | Stack |
+|---|---|---|
+| [StudyFlow](https://github.com/cdantass/StudyFlow) | Study from PDFs: RAG Q&A, summaries, quizzes and flashcards with local AI | Java, Spring Boot, React, PostgreSQL, Ollama |
+| [PaymentAPI](https://github.com/cdantass/PaymentAPI) | Pix payments with signed webhooks, idempotency and observability | Java, Spring Boot, PostgreSQL, OpenTelemetry |
+| [Legacy Code Explainer](https://github.com/cdantass/Legacy-Code-Explainer) | Legacy code analysis and documentation with RAG | Python, LangGraph, ChromaDB, Docker |
+| [PlantVision](https://github.com/cdantass/PlantVision) | Plant disease diagnosis from images, with Grad-CAM | Python, TensorFlow, FastAPI |
 
-<img align="left" alt="Java" title="Java" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />
-<img align="left" alt="Spring Boot" title="Spring Boot" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" />
-<img align="left" alt="Go" title="Golang" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" />
-<img align="left" alt="Python" title="Python" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
-<img align="left" alt="AWS" title="AWS" width="30px" style="padding-right: 10px;" src="https://skillicons.dev/icons?i=aws" />
-<img align="left" alt="PostgreSQL" title="PostgreSQL" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" />
-<img align="left" alt="Redis" title="Redis" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" />
-<img align="left" alt="Docker" title="Docker" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" />
-<img align="left" alt="GitHub Actions" title="GitHub Actions" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" />
-<img align="left" alt="React" title="React" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
-<img align="left" alt="Angular" title="Angular" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" />
-<img align="left" alt="TensorFlow" title="TensorFlow" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" />
-<img align="left" alt="OpenCV" title="OpenCV" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" />
-<img align="left" alt="Git" title="Git" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
-<img align="left" alt="GitHub" title="GitHub" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" />
+## Technologies
 
-<br/><br/>
+Java · Spring Boot · Python · FastAPI · Django · PostgreSQL · Docker · AWS · React · Git
 
----
+## Contact
 
-## 📊 Statistics
-
-<p align="center">
- <img
-  height="170"
-  src="https://github-readme-streak-stats.herokuapp.com/?user=cdantass&theme=tokyonight&hide_border=true"
- />
-</p>
+[LinkedIn](https://www.linkedin.com/in/cauad/)
